@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Vibrary project skill picker launcher (macOS/Linux).
+# Put this folder on PATH, or symlink this file into ~/bin, then run `vibrary <cmd>` in a project.
+DIR="$(cd "$(dirname "$0")" && pwd)"
+exec bash "$DIR/bin/project.sh" "$@"
